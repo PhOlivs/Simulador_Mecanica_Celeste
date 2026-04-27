@@ -732,12 +732,11 @@ Erro        = 0,0000%
 ### Requisitos
 
 - Python 3.8 ou superior
-- pip
 
 ### Instalação das dependências
 
 ```bash
-pip install numpy matplotlib
+pip install -r requirements.txt
 ```
 
 ### Execução
@@ -778,7 +777,7 @@ resultados = simular(
 
 ```
 📂 Simulador de Mecânica Celeste/
-├── 📄 mecanica_celeste.ipynb       ← Script principal
+├── 📄 mecanica_celeste.py          ← Script principal
 ├── 📄 README.md                    ← Documentação
 └── 📂 resultados_mecanica_celeste/
     ├── 🖼️  01_orbitas_2d.png        ← Órbitas no plano eclíptico
